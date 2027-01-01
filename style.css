@@ -733,3 +733,10 @@ footer {
         min-height: 40px;
     }
 }
+.logo {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    display: block;
+}
