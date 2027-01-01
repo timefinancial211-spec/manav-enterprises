@@ -49,7 +49,7 @@ nav a:hover {
 
 .hero {
     min-height: 80vh;
-    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    background: linear-gradient(135deg, #080808, #292015, #b8860b);
     color: white;
     display: flex;
     flex-direction: column;
@@ -805,4 +805,8 @@ footer {
     .hero p {
         font-size: 16px;
     }
+}/* Premium Black and Gold Theme */
+
+.hero {
+    background: linear-gradient(135deg, #080808, #292015, #b8860b) !important;
 }
