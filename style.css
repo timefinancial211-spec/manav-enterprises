@@ -739,4 +739,70 @@ footer {
     object-fit: contain;
     border-radius: 8px;
     display: block;
+}/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        padding: 10px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 85px;
+        height: auto;
+    }
+
+    header input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    header nav a {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    #login-btn, #cart {
+        padding: 8px 12px;
+        font-size: 13px;
+        margin: 0;
+    }
+
+    .categories {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .categories button {
+        flex-shrink: 0;
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+        height: auto;
+        min-height: 0;
+    }
+
+    .hero h1, .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
 }
