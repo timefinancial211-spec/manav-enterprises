@@ -16,14 +16,16 @@ body {
 }
 
 header {
-    background: #0f172a;
+    background: #081c3b;
     color: white;
-    padding: 25px 8%;
+    padding: 12px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 15px;
+    border-bottom: 3px solid #f5a623;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
 }
 
 header h1 {
@@ -48,15 +50,15 @@ nav a:hover {
 }
 
 .hero {
-    min-height: 80vh;
-    background: linear-gradient(135deg, #080808, #292015, #b8860b);
+    min-height: 60vh;
+    background: linear-gradient(135deg, #081c3b, #153b70, #b8860b);
     color: white;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 40px 20px;
+    padding: 50px 20px;
 }
 
 .hero h2 {
@@ -70,17 +72,18 @@ nav a:hover {
 }
 
 .btn {
-    background: #38bdf8;
-    color: #0f172a;
+    background: #f5a623;
+    color: #081c3b;
     padding: 15px 35px;
-    border-radius: 8px;
+    border-radius: 12px;
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
 .btn:hover {
-    background: white;
+    background: #ffc857;
     transform: translateY(-3px);
 }
 
@@ -273,13 +276,16 @@ section h2 {
 .product-card {
     background: white;
     padding: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #00000010;
-    transition: 0.3s;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(8,28,59,0.08);
+    transition: all 0.3s ease;
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
+    border-color: #f5a623;
+    box-shadow: 0 12px 25px rgba(8,28,59,0.15);
 }
 
 .product-card img {
@@ -299,18 +305,23 @@ section h2 {
     color: #15803d;
     margin: 15px 0;
 }
-
 .product-card button {
-    background: #0f172a;
+    background: #081c3b;
     color: white;
     width: 100%;
     border: none;
-    padding: 12px;
-    border-radius: 6px;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 .product-card button:hover {
-    background: #2563eb;
+    background: #f5a623;
+    color: #081c3b;
+    transform: translateY(-2px);
 }
 
 #about {
@@ -809,4 +820,33 @@ footer {
 
 .hero {
     background: linear-gradient(135deg, #080808, #292015, #b8860b) !important;
+}
+/* MANAV ENTERPRISES Modern Theme */
+
+header {
+    background: #081c3b;
+    border-bottom: 3px solid #f5a623;
+}
+
+.hero {
+    background: linear-gradient(135deg, #081c3b, #153b70, #b8860b) !important;
+}
+
+.hero .btn {
+    background: #f5a623;
+    color: #081c3b;
+    border-radius: 12px;
+}
+
+.hero .btn:hover {
+    background: #ffc857;
+    color: #081c3b;
+}
+
+nav a:hover {
+    color: #f5a623;
+}
+
+footer {
+    background: #081c3b;
 }
